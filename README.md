@@ -1,2 +1,2 @@
 # Data-Projects
-Projects done in my free time, outside of class.
+Projects done in my free time
